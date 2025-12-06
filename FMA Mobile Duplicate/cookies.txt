@@ -1,0 +1,16 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+fma-mobile.aiwaapp.live	TRUE	/site/52853	FALSE	1999999999	googtrans	deleted
+.fma-mobile.aiwaapp.live	TRUE	/site/52853	FALSE	1999999999	googtrans	deleted
+fma-mobile.aiwaapp.live	TRUE	/token	FALSE	1999999999	googtrans	deleted
+fma-mobile.aiwaapp.live	TRUE	/	FALSE	1999999999	13e298688139b8316ee8cd4fa370cd47	p9hs2fm99prtkoclo232rcpm06
+.google.com	TRUE	/	FALSE	1999999999	__Secure-BUCKET	CCI
+translate.google.com	TRUE	/	FALSE	1999999999	SameSite	lax
+aiwaapp.ai	TRUE	/	FALSE	1999999999	8b53c6ff77ada5ac2d3dc2fc3ac52972	huogomh193u5kjn716cn6p84ng
+fma-mobile.aiwaapp.live	TRUE	/	FALSE	1999999999	googtrans	deleted
+fma-mobile.aiwaapp.live	TRUE	/	FALSE	1999999999	googtrans	deleted
+fma-mobile.aiwaapp.live	TRUE	/	FALSE	1999999999	googtrans	deleted
+.fma-mobile.aiwaapp.live	TRUE	/	FALSE	1999999999	googtrans	deleted
+.fma-mobile.aiwaapp.live	TRUE	/	FALSE	1999999999	googtrans	deleted
+aiwaapp.live	TRUE	/	FALSE	1999999999	googtrans	deleted
+
